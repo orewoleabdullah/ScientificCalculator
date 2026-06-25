@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#0d1117">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Header Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/matrix_header"
+            android:textSize="22sp"
+            android:textColor="#ffffff"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp"
+            android:layout_marginTop="50dp"/>
+
+        <!-- Matrix Size Selection -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="20dp"
+            android:padding="8dp"
+            android:background="#161b22">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/select_matrix_size"
+                android:textSize="16sp"
+                android:textColor="#8b949e"/>
+            <Spinner
+                android:id="@+id/spinnerSize"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <!-- Input Grid for Matrix A -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/matrix_a_label"
+            android:textSize="16sp"
+            android:textColor="#58a6ff"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+        <GridLayout
+            android:id="@+id/gridA"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Input Grid for Matrix B -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/matrix_b_label"
+            android:textSize="14sp"
+            android:textColor="#8b949e"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+        <GridLayout
+            android:id="@+id/gridB"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="28dp"/>
+
+        <!-- Matrix Operation Action Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="20dp">
+            <Button android:id="@+id/btnMatAdd"  android:layout_width="0dp" android:layout_weight="1" android:layout_height="50dp" android:text="A+B" android:textSize="16sp" android:layout_margin="2dp"/>
+            <Button android:id="@+id/btnMatSub"  android:layout_width="0dp" android:layout_weight="1" android:layout_height="50dp" android:text="A−B" android:textSize="16sp" android:layout_margin="2dp"/>
+            <Button android:id="@+id/btnMatMul"  android:layout_width="0dp" android:layout_weight="1" android:layout_height="50dp" android:text="A×B" android:textSize="16sp" android:layout_margin="2dp"/>
+            <Button android:id="@+id/btnMatDet"  android:layout_width="0dp" android:layout_weight="1" android:layout_height="50dp" android:text="|A|"  android:textSize="16sp" android:layout_margin="2dp"/>
+            <Button android:id="@+id/btnMatTrans" android:layout_width="0dp" android:layout_weight="1" android:layout_height="50dp" android:text="Aᵀ"  android:textSize="16sp" android:layout_margin="2dp"/>
+        </LinearLayout>
+
+        <!-- Result Display Section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:background="#161b22">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/output_result_header"
+                android:textSize="12sp"
+                android:textColor="#8b949e"
+                android:layout_marginBottom="8dp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/tvMatResult"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/result_appear_here"
+                android:textColor="#00e676"
+                android:textSize="18sp"
+                android:fontFamily="monospace"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="#0d1117">
+
+    <!-- Main Title -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/main_title"
+        android:textSize="26sp"
+        android:textColor="#ffffff"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="30dp" />
+
+
+    <!-- Navigation Buttons to Different Calculator Modules -->
+    <Button
+        android:id="@+id/btnScientific"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/scientific_functions"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnMatrix"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/matrix_operations"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnPermComb"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/perm_comb_title"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnStats"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/statistics" />
+
+    <!-- Owner Info -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/author_name"
+        android:textSize="13sp"
+        android:textColor="#8b949e"
+        android:gravity="center"
+        android:layout_marginTop="70dp" />
+
+</LinearLayout>

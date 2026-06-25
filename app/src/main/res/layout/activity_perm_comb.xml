@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#0d1117">
+
+    <!-- Header Title -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/perm_comb_title"
+        android:textSize="22sp"
+        android:textColor="#ffffff"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp"
+        android:layout_marginTop="50dp"/>
+
+    <!-- Input field for 'n' -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/enter_n"
+        android:textColor="#8b949e"
+        android:textSize="15sp"
+        android:layout_marginBottom="4dp"/>
+    <EditText
+        android:id="@+id/etN"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:inputType="number"
+        android:hint="e.g. 5"
+        android:textColor="#ffffff"
+        android:textColorHint="#555555"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:background="#161b22"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Input field for 'r' -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/enter_r"
+        android:textColor="#8b949e"
+        android:textSize="15sp"
+        android:layout_marginBottom="4dp"/>
+    <EditText
+        android:id="@+id/etR"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:inputType="number"
+        android:hint="e.g. 2"
+        android:textColor="#ffffff"
+        android:textColorHint="#555555"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:background="#161b22"
+        android:layout_marginBottom="28dp"/>
+
+    <!-- Calculation Buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="24dp">
+        <Button android:id="@+id/btnNPR" android:layout_width="0dp" android:layout_weight="1" android:layout_height="65dp" android:text="nPr" android:textSize="20sp" android:layout_margin="4dp"/>
+        <Button android:id="@+id/btnNCR" android:layout_width="0dp" android:layout_weight="1" android:layout_height="65dp" android:text="nCr" android:textSize="20sp" android:layout_margin="4dp"/>
+        <Button android:id="@+id/btnFactorial" android:layout_width="0dp" android:layout_weight="1" android:layout_height="65dp" android:text="n!" android:textSize="20sp" android:layout_margin="4dp"/>
+    </LinearLayout>
+
+    <!-- Result Display Container -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:background="#161b22"
+        android:gravity="center">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/output_result_header"
+            android:textSize="12sp"
+            android:textColor="#8b949e"
+            android:layout_marginBottom="6dp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/tvResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/result_placeholder"
+            android:textSize="24sp"
+            android:textColor="#00e676"
+            android:gravity="center"/>
+    </LinearLayout>
+
+</LinearLayout>

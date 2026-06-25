@@ -1,0 +1,52 @@
+<resources>
+    <string name="app_name">ScientificCal</string>
+    <string name="main_title">Scientific Calculator</string>
+
+    <!-- Navigation Buttons -->
+    <string name="scientific_functions">Scientific Functions</string>
+    <string name="matrix_operations">Matrix Operations</string>
+    <string name="perm_comb_title">Permutations &amp; Combinations</string>
+    <string name="statistics">Statistics</string>
+    <string name="author_name">Abdullah Orewole</string>
+
+    <!-- Statistics Module -->
+    <string name="mean_label">Mean = %s</string>
+    <string name="median_label">Median = %s</string>
+    <string name="mode_label">Mode = %s</string>
+    <string name="range_label">Range = %s</string>
+    <string name="variance_label">Variance = %s</string>
+    <string name="std_dev_label">Std Dev = %s</string>
+    <string name="no_mode">No mode</string>
+    <string name="error_comma_sep">Enter numbers separated by commas</string>
+    <string name="stats_header">Statistics Calculator</string>
+    <string name="enter_numbers_hint">Enter numbers separated by commas:</string>
+    <string name="stats_data_hint">e.g. 4, 8, 15, 16, 23, 42</string>
+    <string name="output_result_header">OUTPUT RESULT</string>
+    <string name="result_placeholder">Result: —</string>
+    <string name="btn_mean">Mean</string>
+    <string name="btn_median">Median</string>
+    <string name="btn_mode">Mode</string>
+    <string name="btn_range">Range</string>
+    <string name="btn_variance">Variance</string>
+    <string name="btn_std_dev">Std Dev</string>
+
+    <!-- Matrix Module -->
+    <string name="matrix_header">Matrix Operations</string>
+    <string name="select_matrix_size">Select Matrix Size: </string>
+    <string name="matrix_a_label">Matrix A</string>
+    <string name="matrix_b_label">Matrix B (Not needed for |A| or Aᵀ)</string>
+    <string name="det_a_label">det(A) = %s</string>
+    <string name="result_appear_here">Result will appear here</string>
+
+    <!-- Permutation & Combination Module -->
+    <string name="enter_n">Enter n:</string>
+    <string name="enter_r">Enter r (leave blank for n!):</string>
+    <string name="npr_label">nPr = %s</string>
+    <string name="ncr_label">nCr = %s</string>
+    <string name="fact_label">%1$d! = %2$s</string>
+    <string name="error_invalid_range">Need 0 ≤ r ≤ n</string>
+    <string name="error_invalid_numbers">Enter valid whole numbers</string>
+
+    <!-- Scientific Module -->
+    <string name="error_calc">Error</string>
+</resources>

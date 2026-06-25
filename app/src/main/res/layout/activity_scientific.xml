@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#000000">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <!-- Calculator Display -->
+        <TextView
+            android:id="@+id/tvDisplay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="0"
+            android:textSize="48sp"
+            android:textColor="#ffffff"
+            android:gravity="end|bottom"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Scientific Functions Row 1: Trigonometric and Logarithm -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="4dp">
+            <Button android:id="@+id/btnSin"  android:layout_width="0dp" android:layout_weight="1" android:layout_height="65dp" android:text="sin" android:textSize="18sp" android:layout_margin="4dp" android:backgroundTint="#1C1C1E" android:textColor="#FFFFFF"/>
+            <Button android:id="@+id/btnCos"  android:layout_width="0dp" android:layout_weight="1" android:layout_height="65dp" android:text="cos" android:textSize="18sp" android:layout_margin="4dp" android:backgroundTint="#1C1C1E" android:textColor="#FFFFFF"/>
+            <Button android:id="@+id/btnTan"  android:layout_width="0dp" android:layout_weight="1" android:layout_height="65dp" android:text="tan" android:textSize="18sp" android:layout_margin="4dp" android:backgroundTint="#1C1C1E" android:textColor="#FFFFFF"/>
+            <Button android:id="@+id/btnLog"  android:layout_width="0dp" android:layout_weight="1" android:layout_height="65dp" android:text="log" android:textSize="18sp" android:layout_margin="4dp" android:backgroundTint="#1C1C1E" android:textColor="#FFFFFF"/>
+        </LinearLayout>
+
+        <!-- Scientific Functions Row 2: Hyperbolic and Natural Log -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="4dp">
+            <Button android:id="@+id/btnSinh" android:layout_width="0dp" android:layout_weight="1" android:layout_height="65dp" android:text="sinh" android:textSize="18sp" android:layout_margin="4dp" android:backgroundTint="#1C1C1E" android:textColor="#FFFFFF"/>
+            <Button android:id="@+id/btnCosh" android:layout_width="0dp" android:layout_weight="1" android:layout_height="65dp" android:text="cosh" android:textSize="18sp" android:layout_margin="4dp" android:backgroundTint="#1C1C1E" android:textColor="#FFFFFF"/>
+            <Button android:id="@+id/btnTanh" android:layout_width="0dp" android:layout_weight="1" android:layout_height="65dp" android:text="tanh" android:textSize="18sp" android:layout_margin="4dp" android:backgroundTint="#1C1C1E" android:textColor="#FFFFFF"/>
+            <Button android:id="@+id/btnLn"   android:layout_width="0dp" android:layout_weight="1" android:layout_height="65dp" android:text="ln"   android:textSize="18sp" android:layout_margin="4dp" android:backgroundTint="#1C1C1E" android:textColor="#FFFFFF"/>
+        </LinearLayout>
+
+        <!-- Scientific Functions Row 3: Math Constants and Basic Powers -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="12dp">
+            <Button android:id="@+id/btnSqrt"      android:layout_width="0dp" android:layout_weight="1" android:layout_height="65dp" android:text="√"   android:textSize="20sp" android:layout_margin="4dp" android:backgroundTint="#1C1C1E" android:textColor="#FFFFFF"/>
+            <Button android:id="@+id/btnSquare"    android:layout_width="0dp" android:layout_weight="1" android:layout_height="65dp" android:text="x²"  android:textSize="20sp" android:layout_margin="4dp" android:backgroundTint="#1C1C1E" android:textColor="#FFFFFF"/>
+            <Button android:id="@+id/btnFactorial" android:layout_width="0dp" android:layout_weight="1" android:layout_height="65dp" android:text="n!"  android:textSize="20sp" android:layout_margin="4dp" android:backgroundTint="#1C1C1E" android:textColor="#FFFFFF"/>
+            <Button android:id="@+id/btnPi"        android:layout_width="0dp" android:layout_weight="1" android:layout_height="65dp" android:text="π"   android:textSize="20sp" android:layout_margin="4dp" android:backgroundTint="#1C1C1E" android:textColor="#FFFFFF"/>
+        </LinearLayout>
+
+        <!-- Row 4: Control Buttons (Clear, Percent, Backspace, Divide) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="4dp">
+            <Button android:id="@+id/btnClear" android:layout_width="0dp" android:layout_weight="1" android:layout_height="70dp" android:text="C" android:textSize="22sp" android:layout_margin="4dp" android:backgroundTint="#1C1C1E" android:textColor="#FF453A"/>
+            <Button android:id="@+id/btnPercent" android:layout_width="0dp" android:layout_weight="1" android:layout_height="70dp" android:text="%" android:textSize="22sp" android:layout_margin="4dp" android:backgroundTint="#1C1C1E" android:textColor="#FF453A"/>
+
+            <Button
+                android:id="@+id/btnBackspace"
+                android:layout_width="0dp"
+                android:layout_height="70dp"
+                android:layout_margin="4dp"
+                android:layout_weight="1"
+                android:backgroundTint="#1C1C1E"
+                android:text="⌫"
+                android:textColor="#0A84FF"
+                android:textSize="22sp" />
+
+            <Button
+                android:id="@+id/btnDivide"
+                android:layout_width="0dp"
+                android:layout_height="70dp"
+                android:layout_margin="4dp"
+                android:layout_weight="1"
+                android:backgroundTint="#1C1C1E"
+                android:text="÷"
+                android:textColor="#0A84FF"
+                android:textSize="24sp" />
+        </LinearLayout>
+
+        <!-- Row 5: Numeric 7-8-9 and Multiply -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="4dp">
+            <Button android:id="@+id/btn7"     android:layout_width="0dp" android:layout_weight="1" android:layout_height="70dp" android:text="7" android:textSize="24sp" android:layout_margin="4dp" android:backgroundTint="#1C1C1E" android:textColor="#FFFFFF"/>
+            <Button android:id="@+id/btn8"     android:layout_width="0dp" android:layout_weight="1" android:layout_height="70dp" android:text="8" android:textSize="24sp" android:layout_margin="4dp" android:backgroundTint="#1C1C1E" android:textColor="#FFFFFF"/>
+            <Button android:id="@+id/btn9"     android:layout_width="0dp" android:layout_weight="1" android:layout_height="70dp" android:text="9" android:textSize="24sp" android:layout_margin="4dp" android:backgroundTint="#1C1C1E" android:textColor="#FFFFFF"/>
+            <Button android:id="@+id/btnMultiply" android:layout_width="0dp" android:layout_weight="1" android:layout_height="70dp" android:text="×" android:textSize="24sp" android:layout_margin="4dp" android:backgroundTint="#1C1C1E" android:textColor="#0A84FF"/>
+        </LinearLayout>
+
+        <!-- Row 6: Numeric 4-5-6 and Subtract -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="4dp">
+            <Button android:id="@+id/btn4"   android:layout_width="0dp" android:layout_weight="1" android:layout_height="70dp" android:text="4" android:textSize="24sp" android:layout_margin="4dp" android:backgroundTint="#1C1C1E" android:textColor="#FFFFFF"/>
+            <Button android:id="@+id/btn5"   android:layout_width="0dp" android:layout_weight="1" android:layout_height="70dp" android:text="5" android:textSize="24sp" android:layout_margin="4dp" android:backgroundTint="#1C1C1E" android:textColor="#FFFFFF"/>
+            <Button android:id="@+id/btn6"   android:layout_width="0dp" android:layout_weight="1" android:layout_height="70dp" android:text="6" android:textSize="24sp" android:layout_margin="4dp" android:backgroundTint="#1C1C1E" android:textColor="#FFFFFF"/>
+            <Button android:id="@+id/btnMinus" android:layout_width="0dp" android:layout_weight="1" android:layout_height="70dp" android:text="-" android:textSize="24sp" android:layout_margin="4dp" android:backgroundTint="#1C1C1E" android:textColor="#0A84FF"/>
+        </LinearLayout>
+
+        <!-- Row 7: Numeric 1-2-3 and Add -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="4dp">
+            <Button android:id="@+id/btn1" android:layout_width="0dp" android:layout_weight="1" android:layout_height="70dp" android:text="1" android:textSize="24sp" android:layout_margin="4dp" android:backgroundTint="#1C1C1E" android:textColor="#FFFFFF"/>
+            <Button android:id="@+id/btn2" android:layout_width="0dp" android:layout_weight="1" android:layout_height="70dp" android:text="2" android:textSize="24sp" android:layout_margin="4dp" android:backgroundTint="#1C1C1E" android:textColor="#FFFFFF"/>
+            <Button android:id="@+id/btn3" android:layout_width="0dp" android:layout_weight="1" android:layout_height="70dp" android:text="3" android:textSize="24sp" android:layout_margin="4dp" android:backgroundTint="#1C1C1E" android:textColor="#FFFFFF"/>
+            <Button android:id="@+id/btnPlus" android:layout_width="0dp" android:layout_weight="1" android:layout_height="70dp" android:text="+" android:textSize="24sp" android:layout_margin="4dp" android:backgroundTint="#1C1C1E" android:textColor="#0A84FF"/>
+        </LinearLayout>
+
+        <!-- Bottom Row: 0, Decimal and Equals -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <Button android:id="@+id/btn0" android:layout_width="0dp" android:layout_weight="2" android:layout_height="70dp" android:text="0" android:textSize="24sp" android:layout_margin="4dp" android:backgroundTint="#1C1C1E" android:textColor="#FFFFFF"/>
+            <Button android:id="@+id/btnDot" android:layout_width="0dp" android:layout_weight="1" android:layout_height="70dp" android:text="." android:textSize="24sp" android:layout_margin="4dp" android:backgroundTint="#1C1C1E" android:textColor="#FFFFFF"/>
+            <Button android:id="@+id/btnEqual" android:layout_width="0dp" android:layout_weight="1" android:layout_height="70dp" android:text="=" android:textSize="24sp" android:layout_margin="4dp" android:backgroundTint="#0A84FF" android:textColor="#FFFFFF"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
